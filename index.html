@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f172a"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css"><title>StudyScout Pro</title>
+</head><body>
+<header><div><div class="eyebrow">PERSONAL STUDY INTELLIGENCE</div><h1>StudyScout Pro</h1><p>Admissions, scholarships & funding — matched to you.</p></div><div class="avatar">BM</div></header>
+<main>
+<nav class="tabs">
+<button class="active" data-tab="dashboard">Dashboard</button><button data-tab="opportunities">Opportunities</button><button data-tab="shortlist">Shortlist</button><button data-tab="profile">Profile</button>
+</nav>
+<section id="dashboard" class="tab active">
+<div class="hero card"><div><span class="pill">2027 intake</span><h2>Your current strategy</h2><p>Italy + Japan first. Scholarship-first. English-taught. Target financing ≤ ₹10L.</p></div><div class="bigscore">91<span>/100</span><small>profile strength</small></div></div>
+<div class="grid">
+<div class="metric card"><small>Best current fit</small><b>Pavia MIBE</b><span>94/100</span></div>
+<div class="metric card"><small>Finance priority</small><b>Scholarship-first</b><span>High</span></div>
+<div class="metric card"><small>Academic profile</small><b>B.Com Hons · 7.24</b><span>Updated</span></div>
+<div class="metric card"><small>Experience</small><b>Amazon → Revolut</b><span>Current</span></div>
+</div>
+<div class="card"><div class="row"><h2>What changed</h2><span class="live">● Monitoring</span></div><ul id="updates"><li>Japan scholarship/tuition-reduction radar is active.</li><li>Italy management-programme radar is active.</li><li>Alerts prioritize meaningful deadlines, fee waivers, scholarships and eligibility changes.</li></ul></div>
+</section>
+<section id="opportunities" class="tab"><h2>Recommended now</h2><div id="opps" class="grid"></div></section>
+<section id="shortlist" class="tab"><h2>Your shortlist</h2><div id="saved"></div></section>
+<section id="profile" class="tab">
+<div class="card"><h2>Profile & scoring</h2>
+<label>CGPA <input id="cgpa" type="number" step=".01" value="7.24"></label>
+<label>Current employer <input id="employer" value="Revolut"></label>
+<label>Joined <input id="joined" value="July 2026"></label>
+<label>Previous employer <input id="previous" value="Amazon"></label>
+<label>Previous experience <input id="exp" value="~2 years"></label>
+<label>Degree <input id="degree" value="B.Com (Hons), 2024"></label>
+<label>Budget target (₹) <input id="budget" type="number" value="1000000"></label>
+<button id="saveProfile">Save profile & recalculate</button>
+</div>
+<div class="card"><h3>Preferences</h3><p>English-taught · prefer MOI over IELTS · Italy/Japan priority · management/project/operations/fintech · scholarships, tuition reductions and application-fee waivers prioritized.</p></div>
+</section>
+</main>
+<div id="toast"></div>
+<script src="app.js"></script></body></html>
